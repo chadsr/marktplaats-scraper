@@ -784,9 +784,9 @@ wheels = [
 
 [[package]]
 name = "xvfbwrapper"
-version = "0.2.29"
+version = "0.2.38"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/6f/b8/ff7f535ce45dd1cb1c871cb01d6e7df5d31acba58a399c732528722008f4/xvfbwrapper-0.2.29.tar.gz", hash = "sha256:5fca91867376eee6c324bdfdc6d58ee45fa6296bb6ce98815614089342418243", size = 12853, upload-time = "2026-07-23T23:06:11.195Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3d/c8/7977b40fa6dd47bdbe608d4f1fc1848bfbda176e83cc607a8e6a47c336ad/xvfbwrapper-0.2.38.tar.gz", hash = "sha256:ef0cffe656cb48f63293fec07ea8ad3feb199283f16b33acc5f3195765c2db74", size = 13312, upload-time = "2026-11-12T00:10:58.266Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3f/b1/fce88472306a62a35655c2bc64f22921313022e8b4f8534c2b61ff135a43/xvfbwrapper-0.2.29-py3-none-any.whl", hash = "sha256:6c4f411fdb10ee6e1ec7a5c69b67bc8d9720cfb294de0ffa45721bc8ba1cdd6b", size = 7086, upload-time = "2026-07-23T23:06:10.178Z" },
+    { url = "https://files.pythonhosted.org/packages/ea/70/7f2f3a67bcaff62efe695ba78841674c2d401a28417f0e41cd15389b415b/xvfbwrapper-0.2.38-py3-none-any.whl", hash = "sha256:d51d726ff8f534445878003e319dc19656ec8d7874294ef046e5e5d101161b37", size = 7436, upload-time = "2026-11-12T00:10:56.875Z" },
 ]
